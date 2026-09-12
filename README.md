@@ -1,5 +1,5 @@
 # About Me:
-CS Student at George Brown College | Building Real-World Web Projects | IT Support & Customer Service 
+cst student | IT support & customer service 
 
 
 ## Socials:
